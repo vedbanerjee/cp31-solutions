@@ -1,0 +1,1 @@
+{"name":"Local: 1837b","url":"/home/vedbanerjee/Documents/iitb/cp31/900/1837b.cpp","tests":[{"id":1794588830669,"input":"4\n4\n<<>>\n4\n>><<\n5\n>>>>>\n7\n<><><><\n","output":"3\n3\n6\n2\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/vedbanerjee/Documents/iitb/cp31/900/1837b.cpp","group":"local","local":true}
