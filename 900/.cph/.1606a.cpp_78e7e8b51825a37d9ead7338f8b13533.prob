@@ -1,1 +1,0 @@
-{"name":"Local: 1606a","url":"/home/vedbanerjee/Documents/iitb/cp31/900/1606a.cpp","tests":[{"id":1795249940069,"input":"4\nb\naabbbabaa\nabbb\nabbaab\n","output":"b\naabbbabaa\nbbbb\nabbaaa"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/vedbanerjee/Documents/iitb/cp31/900/1606a.cpp","group":"local","local":true}
